@@ -6,13 +6,13 @@ On this page you can find the following information:
 
 * [Overview](#Overview)
 
-* Debugging with Graft
+* [Debugging with Graft](#Debugging with Graft)
 
-* Testing with Graft
+* [Testing with Graft](#Testing with Graft)
 
-* Limitations
+* [Limitations](#Limitations)
 
-* Feature List
+* [Feature List](#Feature List)
 
 The rest of this wiki contains information about the following topics:
 * How to debug with Graft
