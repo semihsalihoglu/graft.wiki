@@ -1,1 +1,1 @@
-Welcome to the distributed_graph_debugger wiki!
+# GRAFT: A Distributed Debugger and Testing Tool for Apache Giraph
