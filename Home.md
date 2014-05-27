@@ -11,9 +11,14 @@ Recommended Ways of Using Graft
    2. large graphs, running on a cluster to catch wrong messages or vertex values. When running on a large cluster and some values 
    3. large graphs, running on the cluster to catch an exception
 Testing with Graft
-   * 
+   * End-to-End Tests
+   * Note about Unit tests
 Limitations & Future Work
+   * If vertices use any state that is not stored in aggregators, or vertex values, we cannot capture it. E.g. a static field used by vertices.
+   * Topology Changes
 Other Features
+   * Master.compute()
+   * A very simple command line interface to list captured scenario, generateTestCases for replicating captured scenarios and debugging, and launch Graft GUI.
 
 The rest of this wiki contains information about the following topics:
 * How to debug with Graft
