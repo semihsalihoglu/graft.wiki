@@ -1,1 +1,1 @@
-GRAFT: A Distributed Debugger and Testing Tool for Apache Giraph
+**GRAFT: A Distributed Debugger and Testing Tool for Apache Giraph**
