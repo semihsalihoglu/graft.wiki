@@ -8,18 +8,18 @@ On this page you can find the following information:
 
 * [Debugging with Graft](#debugging-with-graft)
 
-* [Testing with Graft](#Testing with Graft)
+* [Testing with Graft](#testing-with-graft)
 
-* [Limitations](#Limitations)
+* [Limitations](#limitations)
 
-* [Feature List](#Feature List)
+* [Feature List](#feature-list)
 
 The rest of this wiki contains information about the following topics:
-* How to debug with Graft
-* Command line interface
-* GUI (Screenshots)
-* Other Examples (the 3 recommended ways)
-* Architecture of Graft
+* [[How to debug with Graft]]
+* [[Command line interface]]
+* [[Graft GUI]] (Screenshots)
+* [[Other Examples]] (the 3 recommended ways)
+* [[Architecture of Graft]]
 
 # Overview
   * Mention DebugConfig and that users can use custom DebugConfigs to capture message violations and vertex value violations and/or to pick which vertices to debug in a more sophisticated way than simply specifying its ID. 
