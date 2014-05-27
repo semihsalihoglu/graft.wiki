@@ -20,7 +20,11 @@ Other pages of this wiki covers the following topics:
 * [[Architecture of Graft]]
 
 # Overview
-Graft is debugging and testing tool for programs written for [Apache Giraph](https://giraph.apache.org/)
+Graft is debugging and testing tool for programs written for [Apache Giraph](https://giraph.apache.org/). In particular Graft helps users find bugs in their [Computation.compute()]() and [Master.compute()]() methods that result in a wrong computation being made on the graph, such as vertices sending wrong messages, or being assigned wrong vertex values, or updating aggregators in a wrong way. It is not designed to help users identify performance bottlenecks in Giraph or their programs. 
+
+  
+
+
   * Mention DebugConfig and that users can use custom DebugConfigs to capture message violations and vertex value violations and/or to pick which vertices to debug in a more sophisticated way than simply specifying its ID. 
 
 # Debugging with Graft
