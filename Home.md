@@ -16,9 +16,9 @@ Other pages of this wiki covers the following topics:
 * [[Architecture of Graft]]
 
 # Overview
-Graft is debugging and testing tool for programs written for [Apache Giraph](https://giraph.apache.org/). In particular Graft helps users find bugs in their [Computation.compute()]() and [Master.compute()]() methods that result in a wrong computation being made on the graph, such as vertices sending wrong messages, or being assigned wrong vertex values, or updating aggregators in a wrong way. It is not designed to help users identify performance bottlenecks in Giraph or their programs. For an overview of Apache Giraph, please see [Giraph documentation] 
+Graft is debugging and testing tool for programs written for [Apache Giraph](https://giraph.apache.org/). In particular Graft helps users find bugs in their [Computation.compute()]() and [Master.compute()]() methods that result in a wrong computation being made on the graph, such as vertices sending wrong messages, or being assigned wrong vertex values, or updating aggregators in a wrong way. It is not designed to help users identify performance bottlenecks in Giraph or their programs. For an overview of Apache Giraph, please see [Giraph documentation](https://giraph.apache.org/intro.html) and the original [Pregel paper](http://kowshik.github.io/JPregel/pregel_paper.pdf).
 
-Two of the common debugging cycles, Giraph programs go through are the following:
+Two of the common debugging cycles that Giraph programs go through are the following:
 
 1. In the initial development cycle, the programmer first writes a Computation.compute() and optionally a Master.compute() method. Then he constructs a very small graph, say several vertices and edges, inside a text file and runs Giraph locally using the constructed small graph. The programmer puts println statements inside the compute() methods to dump one or more of: 1) messages being sent; 2) vertex values that are being set; 3) aggregator values that are being updated. Finally, the programmer inspects the log file of the local Hadoop worker to look at the dumped information and try to catch either a wrong-looking message, vertex value, or aggregator value. 
 
