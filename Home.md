@@ -3,13 +3,9 @@
 On this page you can find information about the following:
 
 * [Overview](#overview)
-
 * [Debugging with Graft](#debugging-with-graft)
-
 * [Testing with Graft](#testing-with-graft)
-
 * [Limitations](#limitations)
-
 * [Feature List](#feature-list)
 
 Other pages of this wiki covers the following topics:
@@ -20,7 +16,7 @@ Other pages of this wiki covers the following topics:
 * [[Architecture of Graft]]
 
 # Overview
-Graft is debugging and testing tool for programs written for [Apache Giraph](https://giraph.apache.org/). In particular Graft helps users find bugs in their [Computation.compute()]() and [Master.compute()]() methods that result in a wrong computation being made on the graph, such as vertices sending wrong messages, or being assigned wrong vertex values, or updating aggregators in a wrong way. It is not designed to help users identify performance bottlenecks in Giraph or their programs. For an overview of Apache Giraph, please see [Giraph documentation] 
+Graft is debugging and testing tool for programs written for [Apache Giraph](https://giraph.apache.org/). In particular Graft helps users find bugs in their [Computation.compute()](http://giraph.apache.org/apidocs/org/apache/giraph/graph/Computation.html#compute(org.apache.giraph.graph.Vertex,%20java.lang.Iterable)) and [MasterCompute.compute()](http://giraph.apache.org/apidocs/org/apache/giraph/master/MasterCompute.html#compute()) methods that result in a wrong computation being made on the graph, such as vertices sending wrong messages, or being assigned wrong vertex values, or updating aggregators in a wrong way. It is not designed to help users identify performance bottlenecks in Giraph or their programs. For an overview of Apache Giraph, please see [Giraph documentation](http://giraph.apache.org).
 
 Two common ways programmers debug Giraph programs are the following: 1) Programmer constructs a very small graph, say several vertices and edges. Runs Giraph locally, puts println statements in the code to dump the messages being sent 
 
