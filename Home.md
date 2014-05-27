@@ -12,7 +12,7 @@ On this page you can find information about the following:
 
 * [Feature List](#feature-list)
 
-The rest of this wiki contains information about the following topics:
+Other pages of this wiki covers the following topics:
 * [[How to debug with Graft]]
 * [[Command line interface]]
 * [[Graft GUI]] (Screenshots)
