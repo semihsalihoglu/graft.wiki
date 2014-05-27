@@ -20,7 +20,7 @@ Other pages of this wiki covers the following topics:
 * [[Architecture of Graft]]
 
 # Overview
-Graft is debugging and testing tool for programs written for [[Apache Giraph]](https://giraph.apache.org/)
+Graft is debugging and testing tool for programs written for [Apache Giraph](https://giraph.apache.org/)
   * Mention DebugConfig and that users can use custom DebugConfigs to capture message violations and vertex value violations and/or to pick which vertices to debug in a more sophisticated way than simply specifying its ID. 
 
 # Debugging with Graft
