@@ -4,7 +4,7 @@
 
 On this page you can find the following information:
 
-* [[Overview|#Overview]]
+* [Overview](#Overview)
 
 * Debugging with Graft
 
