@@ -6,7 +6,7 @@ On this page you can find the following information:
 
 * [Overview](#Overview)
 
-* [Debugging with Graft](#Debugging with Graft)
+* [Debugging with Graft](#Debugging-with-Graft)
 
 * [Testing with Graft](#Testing with Graft)
 
