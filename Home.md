@@ -1,8 +1,6 @@
 **GRAFT: A Distributed Debugger and Testing Tool for Apache Giraph**
 
-[[introduction to foo|FooIntro]]
-
-On this page you can find the following information:
+On this page you can find information about the following:
 
 * [Overview](#overview)
 
