@@ -4,9 +4,9 @@
 
 On this page you can find the following information:
 
-* [Overview](#Overview)
+* [Overview](#overview)
 
-* [Debugging with Graft](#Debugging-with-Graft)
+* [Debugging with Graft](#debugging-with-graft)
 
 * [Testing with Graft](#Testing with Graft)
 
