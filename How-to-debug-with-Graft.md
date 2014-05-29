@@ -4,7 +4,7 @@ Graft can launch typical Giraph jobs in debugging mode, with little code change 
 In this page, the following topics are described:
 
 * [How to launch Giraph jobs for debugging using Graft](#launching-giraph-jobs-for-debugging)
-* What debugging options Graft provides
+* [What debugging options Graft provides](#options-for-advanced-debugging)
 * [How to use a custom DebugConfig class](#using-custom-debugconfig)
 
 ## Launching Giraph Jobs for Debugging
@@ -39,6 +39,8 @@ giraph-debug \
 
 Find and copy the job identifier from the output, e.g., `job_201405221715_0005`, to later access what's been captured through Graft's [[command-line interface]] or [[graphical user interface|Graft GUI]].
 
+
+## Options for Advanced Debugging
 
 ### Capturing Certain Supersteps
 It is possible to tell Graft which supersteps to debug by passing the numbers over the `-S` option:
@@ -91,4 +93,15 @@ giraph-debug  -C $COMPUTATION_CLASS  $JAR_FILE  org.apache.giraph.GiraphRunner  
 ```
 
 ## Using Custom DebugConfig
-(TODO)
+If none of the above options are sufficient, a custom DebugConfig class can be used to programmatically control the debugging.  The name of the DebugConfig class can be passed after any options, before the jar file:
+```bash
+giraph-debug  ...  $DEBUGCONFIG_CLASS  $JAR_FILE  org.apache.giraph.GiraphRunner  ...
+```
+
+For example, an example DebugConfig included in Graft can be specified as the following:
+```bash
+giraph-debug  -V{1,5,10}  org.apache.giraph.debugger.examples.simpledebug.SimpleShortestPathsDebugConfig \
+    target/giraph-examples-*.jar org.apache.giraph.GiraphRunner \
+    org.apache.giraph.examples.SimpleShortestPathsComputation \
+    # ...
+```
