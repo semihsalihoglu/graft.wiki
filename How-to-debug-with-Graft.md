@@ -7,6 +7,9 @@ In this page, the following topics are described:
 * [What debugging options Graft provides](#options-for-advanced-debugging)
 * [How to use a custom DebugConfig class](#using-custom-debugconfig)
 
+Graft must be already installed as written in the [[How to Install|Installing Graft]] page.
+
+
 ## Launching Giraph Jobs for Debugging
 
 ### Basic Debugging
