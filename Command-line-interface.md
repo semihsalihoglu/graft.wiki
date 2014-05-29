@@ -1,4 +1,4 @@
-## Graft's Command Line Interface
+# Graft's Command Line Interface
 Most of Graft's basic functionality is available through its command-line interface.  In addition to [[launching a Giraph job for debugging|How to debug with Graft]], the command-line interface provides the following modes:
 
 * [Listing the captured job IDs](#listing-all-captured-job-ids)
@@ -8,7 +8,7 @@ Most of Graft's basic functionality is available through its command-line interf
 * [Generating JUnit test code for the MasterCompute class replicating the context at a particular superstep](#generating-junit-test-for-mastercompute)
 
 
-### Listing All Captured Job IDs
+## Listing All Captured Job IDs
 
 ```bash
 giraph-debug list
@@ -36,7 +36,7 @@ list  job_201405271720_0015
 list  job_201405271720_0016
 ```
 
-### Listing Traces Captured for a Job
+## Listing Traces Captured for a Job
 
 ```bash
 giraph-debug list  $JOB_ID
@@ -95,7 +95,7 @@ mktest           job_201405271720_0016     6        7  Test_job_201405271720_001
 mktest           job_201405271720_0016     9       10  Test_job_201405271720_0016_S9_V10
 ```
 
-### Viewing a Captured Trace
+## Viewing a Captured Trace
 
 ```bash
 giraph-debug dump  $JOB_ID  $SUPERSTEP_NO  $VERTEX_ID
@@ -127,7 +127,7 @@ outgoingMessage: destinationId: 11 message: 5500.0
 hasExceptionWrapper: false
 ```
 
-### Generating JUnit Test for Computation
+## Generating JUnit Test for Computation
 
 ```bash
 giraph-debug mktest  $JOB_ID  $SUPERSTEP_NO  $VERTEX_ID  $TEST_NAME
@@ -140,7 +140,7 @@ Wrote Test_job_201405271720_0016_S9_V10.java
 ```
 
 
-### Generating JUnit Test for MasterCompute
+## Generating JUnit Test for MasterCompute
 
 ```bash
 giraph-debug mktest-master  $JOB_ID  $SUPERSTEP_NO  $TEST_NAME
