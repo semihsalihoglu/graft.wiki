@@ -1,11 +1,11 @@
 ## Graft's Command Line Interface
-Most of Graft's basic functionality is available through its command-line interface.  In addition to launching a Giraph job for debugging, the command-line interface provides the following modes:
+Most of Graft's basic functionality is available through its command-line interface.  In addition to [[launching a Giraph job for debugging|How to debug with Graft]], the command-line interface provides the following modes:
 
-* Listing the captured job IDs
-* Listing the supersteps and vertices whose traces have been captured for a job
-* Viewing an individual trace
-* Generating JUnit test code for a Computation class replicating the context of a vertex at a particular superstep
-* Generating JUnit test code for the MasterCompute class replicating the context at a particular superstep
+* [Listing the captured job IDs](#listing-all-captured-job-ids)
+* [Listing the supersteps and vertices whose traces have been captured for a job](#listing-traces-captured-for-a-job)
+* [Viewing an individual trace](#viewing-a-captured-trace)
+* [Generating JUnit test code for a Computation class replicating the context of a vertex at a particular superstep](#generating-junit-test-for-computation)
+* [Generating JUnit test code for the MasterCompute class replicating the context at a particular superstep](#generating-junit-test-for-mastercompute)
 
 
 ### Listing All Captured Job IDs
