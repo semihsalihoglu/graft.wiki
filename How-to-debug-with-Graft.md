@@ -1,4 +1,4 @@
-# How To Debug with Graft
+# How to Debug with Graft
 Graft can launch typical Giraph jobs in debugging mode, with little code change by the user.  Especially when Giraph jobs are launched using the [GiraphRunner](https://giraph.apache.org/apidocs/org/apache/giraph/GiraphRunner.html), Graft provides a simple way to switch them to debugging mode.  It automatically instruments the user's Computation class as well as the MasterCompute class, and injects necessary classes for capturing traces to the temporary jar submitted for the job for debugging.
 
 In this page, the following topics are described:
