@@ -93,7 +93,7 @@ giraph-debug  -C $COMPUTATION_CLASS  $JAR_FILE  org.apache.giraph.GiraphRunner  
 ```
 
 ## Using Custom DebugConfig
-If none of the above options are sufficient, a [[custom DebugConfig class can be used to programmatically control the debugging|Other Examples]].  The name of the DebugConfig class can be passed after any options, before the jar file:
+If none of the above options are sufficient, a [[custom DebugConfig class can be used to programmatically control the debugging|Advanced Examples]].  The name of the DebugConfig class can be passed after any options, before the jar file:
 ```bash
 giraph-debug  ...  $DEBUGCONFIG_CLASS  $JAR_FILE  org.apache.giraph.GiraphRunner  ...
 ```
