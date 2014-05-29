@@ -1,6 +1,10 @@
 (TODO) How to get and install Graft and its prerequisites.
 
-### Get Protocol Buffers
+## Prerequisites for Building Graft
+### Getting Maven
+(TODO)
+
+### Getting Protocol Buffers
 If your system doesn't have `protoc` command, you need to install [Protocol Buffers](https://code.google.com/p/protobuf/):
 
     wget https://protobuf.googlecode.com/files/protobuf-2.5.0.tar.gz
@@ -11,12 +15,13 @@ If your system doesn't have `protoc` command, you need to install [Protocol Buff
     make check
     make install
 
-### Get Giraph Trunk
+## Building Graft
+### Getting Giraph Trunk
     git clone https://github.com/apache/giraph.git -b trunk
     cd giraph
     mvn -DskipTests --projects .,giraph-core install
 
-### Get Graft under Giraph, Build and Install It
+### Getting Graft under Giraph, Building and Installing It
     git clone https://github.com/semihsalihoglu/graft.git giraph-debugger
     cd giraph-debugger
     mvn -DskipTests compile
