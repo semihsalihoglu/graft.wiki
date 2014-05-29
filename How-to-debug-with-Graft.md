@@ -3,9 +3,9 @@ Graft can launch typical Giraph jobs in debugging mode, with little code change 
 
 In this page, the following topics are described:
 
-* How to launch Giraph jobs for debugging using Graft
+* [How to launch Giraph jobs for debugging using Graft](#launching-giraph-jobs-for-debugging)
 * What debugging options Graft provides
-* How to use a custom DebugConfig class
+* [How to use a custom DebugConfig class](#using-custom-debugconfig)
 
 ## Launching Giraph Jobs for Debugging
 
