@@ -1,28 +1,34 @@
 On this page we give some other examples of how Graft can help Giraph programmers find bugs in their programs.
 
 Let's first load some graphs into HDFS
-    wget http://infolab.stanford.edu/gps/sample-data/soc-Epinions1-u-n.txt
-    hadoop fs -put soc-Epinions1-u-n.txt /
+```bash
+wget http://infolab.stanford.edu/gps/sample-data/soc-Epinions1-u-n.txt
+hadoop fs -put soc-Epinions1-u-n.txt /
+```
 
 ### Regular Debugging
 In this example, we use the BuggyConnectedComponentsComputation class, which intentionally plants a dummy bug into org.apache.giraph.examples.ConnectedComponentsComputation algorithm. At the end of this algorithm, the value of each vertex v equals to the ID of the component v belongs to. In the original algorithm, the ID of each component is equal to the minimum vertex ID in the component. For sake of demonstration, we change a < to > in the code, and now the ID of each component is the maximum vertex ID in the component. Note that this still finds the components correctly, yet we assume that the programmer is expecting small component ID values for the sake of demonstration. 
 
 The simplest way to start debugging BuggyConnectedComponentsComputation is to run the giraph-debug without any additional parameter. In its default mode giraph-debug will make Graft debug a few vertices from each worker, which we can then visualize by going to the Graft GUI.
 
-    giraph-debug  \
-     target/giraph-debugger-1.1.0-SNAPSHOT-for-hadoop-1.2.1-jar-with-dependencies.jar org.apache.giraph.GiraphRunner \
-     org.apache.giraph.debugger.examples.integrity.BuggyConnectedComponentsComputation \
-     -vif org.apache.giraph.io.formats.IntIntNullTextInputFormat \
-     -vip /soc-Epinions1-u-n.txt \
-     -vof org.apache.giraph.io.formats.IdWithValueTextOutputFormat \
-     -op connected_components_regular.$RANDOM \
-     -w 1 \
-     -ca giraph.SplitMasterWorker=false \
-     # 
+```bash
+giraph-debug  \
+    target/giraph-debugger-1.1.0-SNAPSHOT-for-hadoop-1.2.1-jar-with-dependencies.jar org.apache.giraph.GiraphRunner \
+    org.apache.giraph.debugger.examples.integrity.BuggyConnectedComponentsComputation \
+    -vif org.apache.giraph.io.formats.IntIntNullTextInputFormat \
+    -vip /soc-Epinions1-u-n.txt \
+    -vof org.apache.giraph.io.formats.IdWithValueTextOutputFormat \
+    -op connected_components_regular.$RANDOM \
+    -w 1 \
+    -ca giraph.SplitMasterWorker=false \
+    #
+```
 
 Now save the job Id that Hadoop will print. Now run:
 
-   giraph-debug gui
+```bash
+giraph-debug gui
+```
 
 And point your browser to the link http://{your-host}:8000. And give the Graph jobId in the UI to inspect the vertices that are debugged. You can move forward and backward in the computation by clicking next/previous superstep buttons. This is one of the ways the programmer can catch that the vertex values are increasing other than decreasing.
 
