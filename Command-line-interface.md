@@ -7,6 +7,7 @@ Most of Graft's basic functionality is available through its command-line interf
 * [Generating JUnit test code for a Computation class replicating the context of a vertex at a particular superstep](#generating-junit-test-for-computation)
 * [Generating JUnit test code for the MasterCompute class replicating the context at a particular superstep](#generating-junit-test-for-mastercompute)
 
+It is possible to configure where Graft reads and writes things by [setting some environment variables](#configurable-environment-variables).
 
 ## Listing All Captured Job IDs
 
