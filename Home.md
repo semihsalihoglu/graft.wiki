@@ -1,4 +1,4 @@
-**GRAFT: A Distributed Debugger and Testing Tool for Apache Giraph**
+## GRAFT:<br> A Distributed Debugger and Testing Tool for Apache Giraph
 
 On this page you can find information about the following:
 
@@ -13,7 +13,7 @@ Other pages of this wiki covers the following topics:
 * [[Other Examples]] (the 3 recommended ways)
 * [[Architecture of Graft]]
 
-# Overview
+## Overview
 Graft is a debugging and testing tool for programs written for [Apache Giraph](https://giraph.apache.org/). In particular Graft helps users find bugs in their [_Computation.compute()_](http://giraph.apache.org/apidocs/org/apache/giraph/graph/Computation.html) and [_Master.compute()_](https://giraph.apache.org/giraph-core/apidocs/org/apache/giraph/master/MasterCompute.html) methods that result in an incorrect computation being made on the graph, such as incorrect messages being sent between vertices, vertices being assigned incorrect vertex values, or aggregators being updating in an incorrect way. Note that Graft is NOT designed to help users identify performance bottlenecks in Giraph or their programs. For an overview of Apache Giraph, please see [Giraph documentation](https://giraph.apache.org/intro.html) and the original [Pregel paper](http://kowshik.github.io/JPregel/pregel_paper.pdf). Below we describe how Graft helps users debug and test their Giraph jobs. For a motivation for Graft's approach to debugging and testing please see the section on [motivation for Graft's approach](#motivation-for-grafts-approach).
 
 ***
@@ -36,7 +36,7 @@ Graft has four core components:
 **Testing Giraph programs**: Another functionality of Graft's GUI is to help users easily construct small graphs which they can use for running end-to-end tests. Using the GUI users can also generate code-snippets which wrap the constructed graph in a Giraph's [TestGraph](https://giraph.apache.org/apidocs/org/apache/giraph/utils/TestGraph.html) object, and copy and paste the TestGraph into their test suites.
 
 
-# Motivation for Graft's Approach
+## Motivation for Graft's Approach
 
 Graft's capture-visualize-reproduce approach to debugging is motivated by the observation that the two most common debugging cycles that Giraph users go through--explained momentarily--follow a similar three step process of logging a very small amount of context (i.e., messages, vertex values, aggregators), inspecting log files, and then inspecting the Giraph code to find the bug:
 
@@ -50,7 +50,7 @@ In both of the above debugging cycles, the programmer essentially captures a ver
 * **visualize**: Graft GUI simplifies visualizing the captured contexts.
 * **reproduce**: The generated junit test cases reproduce a captured context under which a bug is exposed and allows programmers to do step-by-step debugging into their _compute()_ methods to inspect
 
-# Limitations
+## Limitations
 
 The main limitation of Graft is that it is able to capture only the context exposed to the vertices and master by Giraph, which includes vertex values, messages, aggregators, the superstep numbers, and some common graph state information, such as the total number of vertices and edges in the graph. Although not recommmended, Giraph programs can depend on many other state, such as static fields of a class, which may be initialized by some vertex in the beginning of the computation. Graft will not be able to capture the value of such static fields and reproduce it for the programmer. 
 
