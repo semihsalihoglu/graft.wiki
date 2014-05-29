@@ -10,7 +10,7 @@ Other pages of this wiki covers the following topics:
 * [[How to debug with Graft]]
 * [[Command line interface]]
 * [[Graft GUI]] (Screenshots)
-* [[Other Examples]] (the 3 recommended ways)
+* [[Advanced Examples]] (the 3 recommended ways)
 * [[Architecture of Graft]]
 
 ## Overview
