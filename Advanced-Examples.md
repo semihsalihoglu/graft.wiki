@@ -34,7 +34,46 @@ And point your browser to the link http://{your-host}:8000. And give the Graph j
 
 ### Vertex Value Constraints
 
-
+```bash
+giraph-debug \
+  org.apache.giraph.debugger.examples.integrity.ConnectedComponentsVValueIntegrityDebugConfig \
+  target/giraph-debugger-1.1.0-SNAPSHOT-for-hadoop-1.2.1-jar-with-dependencies.jar  org.apache.giraph.GiraphRunner  \
+  org.apache.giraph.debugger.examples.integrity.BuggyConnectedComponentsComputation \
+  -vif org.apache.giraph.io.formats.IntIntNullTextInputFormat  \
+  -vip /soc-Epinions1-u-n.txt  \
+  -vof org.apache.giraph.io.formats.IdWithValueTextOutputFormat \
+  -op connected_components_regular.$RANDOM \
+  -w 1 \
+  -ca giraph.SplitMasterWorker=false
+```
 ### Message Value Constraints
 
+```bash
+giraph-debug \
+  org.apache.giraph.debugger.examples.integrity.ConnectedComponentsMsgIntegrityDebugConfig \
+  target/giraph-debugger-1.1.0-SNAPSHOT-for-hadoop-1.2.1-jar-with-dependencies.jar  org.apache.giraph.GiraphRunner  \
+  org.apache.giraph.debugger.examples.integrity.BuggyConnectedComponentsComputation \
+  -vif org.apache.giraph.io.formats.IntIntNullTextInputFormat  \
+  -vip /soc-Epinions1-u-n.txt  \
+  -vof org.apache.giraph.io.formats.IdWithValueTextOutputFormat \
+  -op connected_components_regular.$RANDOM \
+  -w 1 \
+  -ca giraph.SplitMasterWorker=false
+```
+
 ### Catching Exceptions
+
+
+### Combination of Integrity Constraints and Regular File Traces:
+```bash
+giraph-debug -V 100 -V 120 \
+  org.apache.giraph.debugger.examples.integrity.ConnectedComponentsMsgIntegrityDebugConfig \
+  target/giraph-debugger-1.1.0-SNAPSHOT-for-hadoop-1.2.1-jar-with-dependencies.jar  org.apache.giraph.GiraphRunner  \
+  org.apache.giraph.debugger.examples.integrity.BuggyConnectedComponentsComputation \
+  -vif org.apache.giraph.io.formats.IntIntNullTextInputFormat  \
+  -vip /soc-Epinions1-u-n.txt  \
+  -vof org.apache.giraph.io.formats.IdWithValueTextOutputFormat \
+  -op connected_components_regular.$RANDOM \
+  -w 1 \
+  -ca giraph.SplitMasterWorker=false
+```
