@@ -66,7 +66,7 @@ giraph-debug \
 
 ### Combining Integrity Constraint and Regular Traces:
 
-You can also choose to generate regular traces for some vertices and/or their neighbors by specifying 
+Along with capturing message violation constraints, you can also choose to capture regular traces for some vertices and/or their neighbors, by using Graft's command line interfaces options, such as -V, and -N. For a full list of Graft's command line interface options, please [[see|Command line interface]]. 
 
 ```bash
 giraph-debug -V 100 -V 120 -N \
@@ -81,4 +81,4 @@ giraph-debug -V 100 -V 120 -N \
   -ca giraph.SplitMasterWorker=false
 ```
 
-And you can also have full control over what to debug by overriding each method of DebugConfig in your own debug config class, such as whether to catch exceptions, put message of integrity violation constraints, which vertices to debug, and others. For a full list of what can be configured in a custom DebugConfig, please see [[DebugConfig.java|https://github.com/semihsalihoglu/graft/blob/master/src/main/java/org/apache/giraph/debugger/DebugConfig.java]].  
+And you can also have full control over what to capture by overriding each method of DebugConfig in your own debug config class, such as whether to catch exceptions, put message of integrity violation constraints, which vertices to debug, and others. For a full list of what can be configured in a custom DebugConfig, please see [[DebugConfig.java|https://github.com/semihsalihoglu/graft/blob/master/src/main/java/org/apache/giraph/debugger/DebugConfig.java]].  
