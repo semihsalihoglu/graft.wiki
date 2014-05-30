@@ -64,9 +64,12 @@ giraph-debug \
 ### Catching Exceptions
 
 
-### Combination of Integrity Constraints and Regular File Traces:
+### Combining Integrity Constraint and Regular Traces:
+
+You can also choose to generate regular traces for some vertices and/or their neighbors by specifying 
+
 ```bash
-giraph-debug -V 100 -V 120 \
+giraph-debug -V 100 -V 120 -N \
   org.apache.giraph.debugger.examples.integrity.ConnectedComponentsMsgIntegrityDebugConfig \
   target/giraph-debugger-1.1.0-SNAPSHOT-for-hadoop-1.2.1-jar-with-dependencies.jar  org.apache.giraph.GiraphRunner  \
   org.apache.giraph.debugger.examples.integrity.BuggyConnectedComponentsComputation \
@@ -77,3 +80,5 @@ giraph-debug -V 100 -V 120 \
   -w 1 \
   -ca giraph.SplitMasterWorker=false
 ```
+
+And you can also have full control over what to debug by overriding each method of DebugConfig in your own DebugConfig class, such as catchExceptions, isVertexValueCorrect(), isMessageCorrect(), and others. For a full list of what can be configured in a custom DebugConfig, please see [[DebugConfig.java|https://github.com/semihsalihoglu/graft/blob/master/src/main/java/org/apache/giraph/debugger/DebugConfig.java]].  
