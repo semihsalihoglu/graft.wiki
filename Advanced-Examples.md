@@ -29,10 +29,11 @@ Now save the job Id that Hadoop will print. Now run:
 ```bash
 giraph-debug gui
 ```
-
-And point your browser to the link http://{your-host}:8000. And give the Graph jobId in the UI to inspect the vertices that are debugged. You can move forward and backward in the computation by clicking next/previous superstep buttons. This is one of the ways the programmer can catch that the vertex values are increasing other than decreasing.
+And point your browser to the link http://{your-host}:8000. And give the Graph jobId in the UI to inspect the vertices that are debugged. You can move forward and backward in the computation by clicking next/previous superstep buttons. This is one of the ways the programmer can catch that the vertex values are increasing instead of decreasing (the expected behavior in our running example).
 
 ### Vertex Value Constraints
+
+Another way to catch our planted bug in BuggyConnectedComponentsComputation is to specify a vertex value constraint in a custom DebugConfig. The [[ConnectedComponentsVValueIntegrityDebugConfig|https://github.com/semihsalihoglu/graft/blob/master/src/main/java/org/apache/giraph/debugger/examples/integrity/ConnectedComponentsVValueIntegrityDebugConfig.java]] implements the _shouldCheckVertexValueIntegrity()_ and _isVertexValueCorrect(I vertexId, V value)_ methods.  _shouldCheckVertexValueIntegrity()_ simply return true, and  _isVertexValueCorrect(I vertexId, V value)_ verifies that the value of vertices are less than or equal to their IDs. We can run Graft with ConnectedComponentsVValueIntegrityDebugConfig as follows, and Graft will capture a some of the vertices that violate the the constraint specified in this debug config.
 
 ```bash
 giraph-debug \
@@ -46,8 +47,11 @@ giraph-debug \
   -w 1 \
   -ca giraph.SplitMasterWorker=false
 ```
-### Message Value Constraints
+ 
+When you now go to Graft GUI with the jobId hadoop returns, you can see that starting from superstep 2, the V icon on the left will turn red. When you click on the V icon, you will see a capture button next to each vertex that violated our vertex value constraint and that Graft captured (Graft limits how many constraint violations it captures). By clicking on capture you can get the java unit test for that vertex do step-by-step debugging to reproduce how that vertex was assigned a value greater than its ID (you can notice that it was because the vertex received a message larger than it's ID, and picked the maximum instead of minimum, when it was picking which new value to assign to itself.
 
+### Message Value Constraints
+A third way to catch our planted bug is to specify a message value constraint in a custom DebugConfig. The
 ```bash
 giraph-debug \
   org.apache.giraph.debugger.examples.integrity.ConnectedComponentsMsgIntegrityDebugConfig \
@@ -63,6 +67,7 @@ giraph-debug \
 
 ### Catching Exceptions
 
+Graft by default captures traces when a vertex throws an exception. You can reproduce the contexts for these traces by starting Graft's GUI with your jobId, and then go to the superstep in which the exception was thrown. You will see that the E icon on the left hand side will be red. When you click on it you will see a capture button next to each vertex that threw an exception. By clicking on capture you can get the java unit test for the vertex that threw an exception, and do step-by-step debugging to inspect the cause of the exception.
 
 ### Combining Integrity Constraint and Regular Traces:
 
