@@ -48,10 +48,11 @@ giraph-debug \
   -ca giraph.SplitMasterWorker=false
 ```
  
-When you now go to Graft GUI with the jobId hadoop returns, you can see that starting from superstep 2, the V icon on the left will turn red. When you click on the V icon, you will see a capture button next to each vertex that violated our vertex value constraint and that Graft captured (Graft limits how many constraint violations it captures). By clicking on capture you can get the java unit test for that vertex do step-by-step debugging to reproduce how that vertex was assigned a value greater than its ID (you can notice that it was because the vertex received a message larger than it's ID, and picked the maximum instead of minimum, when it was picking which new value to assign to itself.
+When you now go to Graft GUI with the jobId hadoop returns, you can see that starting from superstep 2, the V icon on the left will turn red. When you click on the V icon, you will see a capture button next to each vertex that violated our vertex value constraint and that Graft captured (Graft limits how many constraint violations it captures). By clicking on capture you can get the java unit test for that vertex do step-by-step debugging to reproduce how that vertex was assigned a value greater than its ID. You can notice that it was because the vertex received a message larger than it's ID, and picked the maximum instead of minimum, when it was picking which new value to assign to itself.
 
 ### Message Value Constraints
-A third way to catch our planted bug is to specify a message value constraint in a custom DebugConfig. The
+A third way to catch our planted bug is to specify a message value constraint in a custom DebugConfig. The [[ConnectedComponentsMsgIntegrityDebugConfig|https://github.com/semihsalihoglu/graft/blob/master/src/main/java/org/apache/giraph/debugger/examples/integrity/ConnectedComponentsMsgIntegrityDebugConfig.java]] implements the _shouldCheckMessageIntegrity()_ and _isMessageCorrect(I srcId, I dstId, M1 message)_ methods.  _shouldCheckMessageIntegrity()_ simply return true, and  _isMessageCorrect(I srcId, I dstId, M1 message)_ verifies that the message values sent are less than or equal to the IDs of the source vertices. We can run Graft with ConnectedComponentsMsgIntegrityDebugConfig as follows:
+
 ```bash
 giraph-debug \
   org.apache.giraph.debugger.examples.integrity.ConnectedComponentsMsgIntegrityDebugConfig \
@@ -64,6 +65,8 @@ giraph-debug \
   -w 1 \
   -ca giraph.SplitMasterWorker=false
 ```
+
+Similar to our vertex value constraint example, in the Graft GUI you can see that starting from superstep 2, the M icon on the left will turn red. When you click on the M icon, you will see a capture button next to (srcId, dstId, message) triples for each message that violated our constraint and that Graft captured (again Graft limits how many constraint violations it captures). By clicking on capture you can get the java unit test for the sender vertex of an incorrect message and do a step-by-step debugging to reproduce how that vertex was assigned a value greater than its ID (you can notice that it was because the vertex received a message larger than it's ID, assigned that value to its value incorrectly, and tried to send its value as a message to its neighbors.
 
 ### Catching Exceptions
 
