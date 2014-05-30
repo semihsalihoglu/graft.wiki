@@ -81,4 +81,4 @@ giraph-debug -V 100 -V 120 -N \
   -ca giraph.SplitMasterWorker=false
 ```
 
-And you can also have full control over what to debug by overriding each method of DebugConfig in your own debug config class, such as catchExceptions, isVertexValueCorrect(), isMessageCorrect(), and others. For a full list of what can be configured in a custom DebugConfig, please see [[DebugConfig.java|https://github.com/semihsalihoglu/graft/blob/master/src/main/java/org/apache/giraph/debugger/DebugConfig.java]].  
+And you can also have full control over what to debug by overriding each method of DebugConfig in your own debug config class, such as whether to catch exceptions, put message of integrity violation constraints, which vertices to debug, and others. For a full list of what can be configured in a custom DebugConfig, please see [[DebugConfig.java|https://github.com/semihsalihoglu/graft/blob/master/src/main/java/org/apache/giraph/debugger/DebugConfig.java]].  
