@@ -66,7 +66,7 @@ giraph-debug \
 
 ### Combining Integrity Constraint and Regular Traces:
 
-Along with capturing message violation constraints, you can also choose to capture regular traces for some vertices and/or their neighbors, by using Graft's command line interfaces options, such as -V, and -N. For a full list of Graft's command line interface options, please [[see|Command line interface]]. 
+Along with capturing message violation constraints, you can also choose to capture regular traces for some vertices and/or their neighbors, by using Graft's command line interfaces options, such as -V, and -N. For a full list of Graft's command line interface options, please see our wiki on [[Graft's Command line interface|Command line interface]]. 
 
 ```bash
 giraph-debug -V 100 -V 120 -N \
