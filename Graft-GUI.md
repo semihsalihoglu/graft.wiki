@@ -18,7 +18,7 @@ giraph-debug: Starting Debugger GUI at http://localhost:8000/
 ## Offline testing in Edit Mode
 Edit mode, as mentioned previously, allows users to create their own graphs. The most popular application of this mode is to generate test graphs to validate Giraph programs. The important components of the Edit mode are marked in the figure below - 
 
-![Edit Mode](https://raw.githubusercontent.com/vikeshkhanna/graft/gh-pages/images/edit_mode.png)
+![Edit Mode](https://raw.githubusercontent.com/semihsalihoglu/graft/gh-pages/images/edit_mode.png)
 
 **Graph Canvas**  
 This is the main drawing area that allows users to add/delete nodes and edges to a graph. The following controls may be used to draw the graph - 
@@ -30,11 +30,11 @@ This is the main drawing area that allows users to add/delete nodes and edges to
 
 The various components of the drawn graph are shown below - 
 
-![Graph Components](https://raw.githubusercontent.com/vikeshkhanna/graft/gh-pages/images/graph_canvas.png)
+![Graph Components](https://raw.githubusercontent.com/semihsalihoglu/graft/gh-pages/images/graph_canvas.png)
 
 The node editor is a pop-up that shows node attributes, edge values and outgoing/incoming messages. Double click a node to show the node editor.  
 
-![Node Editor](https://raw.githubusercontent.com/vikeshkhanna/graft/gh-pages/images/node_editor.png)  
+![Node Editor](https://raw.githubusercontent.com/semihsalihoglu/graft/gh-pages/images/node_editor.png)  
 
 Once attributes are added to a node, or edge values are added to an edge through the node editor, the graph canvas is immediately refreshed to show the new information. 
 
@@ -47,7 +47,7 @@ Once attributes are added to a node, or edge values are added to an edge through
 ## Debug a basic Giraph program in Debug Mode
 To debug a Giraph program, the user must enter the Job ID of the Hadoop job spawned by the Giraph program in the "Fetch Job Input" box (see "Edit Mode" screenshot above). The Graph Canvas is updated with the graph structure from the user's Giraph program. Note that only the debugged vertices (as specified in the Debug Config) are shown in the GUI. The Debug Mode has two views - **Graph View**, that shows the node-link structure of the graph, and **Table View**, that shows the same information in a tabular format. Graph View is opened by default for reasonably small graphs. However, for large graphs, only table view is supported. The Graph View for a typical small graph is shown below
 
-![Debug Mode](https://raw.githubusercontent.com/vikeshkhanna/graft/gh-pages/images/debug_basic.png)  
+![Debug Mode](https://raw.githubusercontent.com/semihsalihoglu/graft/gh-pages/images/debug_basic.png)  
 
 The important points to note about the above screenshot are - 
 * Vertices not debugged in this superstep are semi-transparent. 
@@ -57,12 +57,12 @@ The important points to note about the above screenshot are -
 ## Debugging a Giraph program with integrity violations
 Graft allows users to specify message and vertex integrity violations. Vertices that violate these constraints, or throw exceptions are captured by Graft and shown on the left panel (**Validation Panel**) alongside the graph canvas. If at least one vertex violates a constraint or throws an exception, the validation panel shows the corresponding label in a red color. A green label signifies no vertex caused a violation of that type, while a light gray label implies an error in fetching the violation details. For instance, the following job violates vertex integrity constraints while no vertex throws an exception or violates message integrity constraints.
 
-![Validation Panel](https://raw.githubusercontent.com/vikeshkhanna/graft/gh-pages/images/valpanel_compact.png)
-  -> Hover over the panel to see the full labels ->![Validation Panel](https://raw.githubusercontent.com/vikeshkhanna/graft/gh-pages/images/valpanel_preview.png)  
+![Validation Panel](https://raw.githubusercontent.com/semihsalihoglu/graft/gh-pages/images/valpanel_compact.png)
+  -> Hover over the panel to see the full labels ->![Validation Panel](https://raw.githubusercontent.com/semihsalihoglu/graft/gh-pages/images/valpanel_preview.png)  
 
 Click on the erring label to see the violation details. The following screenshot shows the vertex integrity violation details alongside table view.
  
-![Validation Panel](https://raw.githubusercontent.com/vikeshkhanna/graft/gh-pages/images/valpanel_expand.png)
+![Validation Panel](https://raw.githubusercontent.com/semihsalihoglu/graft/gh-pages/images/valpanel_expand.png)
 
 ## Capturing Scenarios for step-by-step debugging.
 Graft allows users to capture the scenarios in which a particular bug can be reproduced. The scenarios that may be captured are -
