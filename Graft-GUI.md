@@ -4,7 +4,7 @@ Graft's GUI is designed to help users visualize debugged Giraph jobs and generat
 * [Offline testing in Edit Mode](#offline-testing-in-edit-mode)
 * [Debugging a basic Giraph program in Debug Mode](#debugging-a-basic-giraph-program-in-debug-mode)
 * [Debugging a Giraph program with integrity violations](#debugging-a-giraph-program-with-integrity-violations)
-* [Capturing Scenarios](#capturing-scenarios-for-step-by-step-debugging) 
+* [Capturing Scenarios for step-by-step debugging](#capturing-scenarios-for-step-by-step-debugging) 
 
 ## Overview
 Graft's GUI has two modes - **Debug Mode**, which is used to visualize debugged Giraph jobs and is explained subsequently, and, **Edit Mode**, which is used to generate custom graphs interactively. By default, the GUI opens in the Edit mode. 
