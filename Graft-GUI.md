@@ -65,7 +65,7 @@ Click on the erring label to see the violation details. The following screenshot
 ![Validation Panel](https://raw.githubusercontent.com/vikeshkhanna/graft/gh-pages/images/valpanel_expand.png)
 
 ## Capturing Scenarios for step-by-step debugging.
-Graft allows the users to capture the scenarios in which a particular bug can be reproduced. The scenarios that may be captured are -
+Graft allows users to capture the scenarios in which a particular bug can be reproduced. The scenarios that may be captured are -
 * Vertex Scenario - Replicates the Computation class context of a particular vertex at a particular superstep. 
 * Master Scenario - Replicates the MasterCompute context of a particular superstep. 
 
