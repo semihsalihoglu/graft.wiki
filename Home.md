@@ -55,3 +55,5 @@ In both of the above debugging cycles, the programmer essentially captures a ver
 The main limitation of Graft is that it is able to capture only the context exposed to the vertices and master by Giraph, which includes vertex values, messages, aggregators, the superstep numbers, and some common graph state information, such as the total number of vertices and edges in the graph. Although not recommmended, Giraph programs can depend on many other state, such as static fields of a class, which may be initialized by some vertex in the beginning of the computation. Graft will not be able to capture the value of such static fields and reproduce it for the programmer. 
 
 Another limitation of Graft is that it currently does not include any visualizations to observe changes made to the topology of the input graph, such as edge and vertex removals or additions. 
+
+Developer Email list: graft-developers@googlegroups.com
