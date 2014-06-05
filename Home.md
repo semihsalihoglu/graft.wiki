@@ -56,4 +56,4 @@ The main limitation of Graft is that it is able to capture only the context expo
 
 Another limitation of Graft is that it currently does not include any visualizations to observe changes made to the topology of the input graph, such as edge and vertex removals or additions. 
 
-Developer Email list: graft-developers@googlegroups.com
+Please send your questions to the Graft developer email list: graft-developers@googlegroups.com
