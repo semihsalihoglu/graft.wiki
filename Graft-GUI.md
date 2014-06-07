@@ -23,7 +23,7 @@ Edit mode, as mentioned previously, allows users to create their own graphs. The
 ### Graph Canvas
 This is the main drawing area that allows users to add/delete nodes and edges to a graph. The following controls may be used to draw the graph - 
 * Click in the open space to add a node, drag from one node to another to add an edge. 
-* Ctrl-drag a node to move the graph layout. 
+* Shift-drag a node to move the graph layout. 
 * Click a node or an edge to select it.
 * Double-click a node to open the node editor (see below for details).
 * Click on a node and start dragging to create an edge. 
