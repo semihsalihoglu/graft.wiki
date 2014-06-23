@@ -1,9 +1,9 @@
-(TODO) How to get and install Graft and its prerequisites.
+This page describes how to install Graft with its prerequisites.
 
 ## Prerequisites for Building Graft
 
 ### Getting Maven
-(TODO)
+Maven 3 is necessary to build Graft.  If you're using Giraph, it's very likely that you already have it installed.  However, if your system doesn't have `mvn` command, see [Maven Download and Installation page](http://maven.apache.org/download.cgi) to install it on your system.
 
 ### Getting Protocol Buffers
 If your system doesn't have `protoc` command, you need to install [Protocol Buffers](https://code.google.com/p/protobuf/):
