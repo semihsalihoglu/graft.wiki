@@ -15,7 +15,7 @@ cd protobuf-2.5.0
 ./configure
 make
 make check
-make install
+sudo make install
 ```
 
 ## Building Graft
