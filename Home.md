@@ -15,6 +15,9 @@ Other pages of this wiki covers the following topics:
 Related Publication:
 * [Semih Salihoglu, Jaeho Shin, Vikesh Khanna, Ba Quan Truong, and Jennifer Widom. 2015. *Graft: A Debugging Tool For Apache Giraph.* In Proceedings of the 2015 ACM SIGMOD International Conference on Management of Data (SIGMOD '15). ACM, New York, NY, USA, 1403-1408.](http://doi.acm.org/10.1145/2723372.2735353)
 
+## Related Talk
+* [Jaeho Shin. *Graft: A Tool for Debugging and Testing   Apache Giraph Programs.* 2nd Giraph & Graph Analytics Meetup at Facebook. Aug 24, 2015.](https://speakerdeck.com/netj/graft-a-tool-for-debugging-and-testing-apache-giraph-programs)
+
 ## Overview
 Graft is a debugging and testing tool for programs written for [Apache Giraph](https://giraph.apache.org/). In particular, Graft helps users find bugs in their [_Computation.compute()_](http://giraph.apache.org/apidocs/org/apache/giraph/graph/Computation.html) and [_Master.compute()_](https://giraph.apache.org/giraph-core/apidocs/org/apache/giraph/master/MasterCompute.html) methods that result in an incorrect computation being made on the graph, such as incorrect messages being sent between vertices, vertices being assigned incorrect vertex values, or aggregators being updating in an incorrect way. Note that Graft is NOT designed for identifying performance bottlenecks in Giraph programs or Giraph itself. For an overview of Apache Giraph, please see [Giraph documentation](https://giraph.apache.org/intro.html) and the original [Pregel paper](http://kowshik.github.io/JPregel/pregel_paper.pdf). Below we describe how Graft helps users debug and test their Giraph jobs. For a motivation for Graft's approach to debugging and testing please see the section on [motivation for Graft's approach](#motivation-for-grafts-approach).
 
