@@ -15,7 +15,7 @@ Other pages of this wiki covers the following topics:
 Related Publication:
 * [Semih Salihoglu, Jaeho Shin, Vikesh Khanna, Ba Quan Truong, and Jennifer Widom. 2015. *Graft: A Debugging Tool For Apache Giraph.* In Proceedings of the 2015 ACM SIGMOD International Conference on Management of Data (SIGMOD '15). ACM, New York, NY, USA, 1403-1408.](http://doi.acm.org/10.1145/2723372.2735353)
 
-## Related Talk
+Related Talk:
 * [Jaeho Shin. *Graft: A Tool for Debugging and Testing   Apache Giraph Programs.* 2nd Giraph & Graph Analytics Meetup at Facebook. Aug 24, 2015.](https://speakerdeck.com/netj/graft-a-tool-for-debugging-and-testing-apache-giraph-programs)
 
 ## Overview
